@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Utils.RateLimiting.Executor" Version="11.0.691" />
+        <PackageReference Include="Soenneker.Utils.RateLimiting.Executor" Version="11.0.692" />
         <PackageReference Include="Soenneker.Dictionaries.Singletons" Version="11.0.173" />
     </ItemGroup>
 </Project>
